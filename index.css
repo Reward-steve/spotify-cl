@@ -1,0 +1,246 @@
+/* --- Root Variables --- */
+:root {
+  --spotify-green: #1db954;
+  --dark-bg: #000;
+  --form-bg: rgb(18, 18, 18);
+  --text-white: #fff;
+  --text-grey: #b3b3b3;
+  --border-grey: #727272;
+  --divider-color: #2a2a2a;
+  --max-width: 420px;
+  --transition-speed: 0.2s;
+  --input-bg: #121212;
+}
+
+/* --- Base Styles --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--form-bg);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--text-white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 10px;
+  overflow-y: auto;
+}
+
+/* --- Card container (Form Container) --- */
+/* The element selector name differs (.card vs .container) but the style is the same */
+.card,
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  border-radius: 12px;
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- Logo and Header --- */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  justify-content: center;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+  display: block;
+}
+
+.logo span {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: var(--text-white);
+}
+
+h1 {
+  font-size: 2.2em;
+  font-weight: 800;
+  margin-bottom: 30px;
+  text-align: center;
+  color: var(--text-white);
+}
+
+/* --- Form Elements --- */
+label {
+  display: block;
+  font-size: 14px;
+  color: var(--text-grey);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* Combining all input types under a single input selector for login form consistency */
+input,
+input[type="email"],
+input[type="text"],
+input[type="tel"] {
+  width: 100%;
+  padding: 16px;
+  background: var(--input-bg);
+  border: 1px solid var(--border-grey);
+  border-radius: 8px;
+  color: var(--text-white);
+  font-size: 16px;
+  margin-bottom: 25px;
+  transition: border-color var(--transition-speed),
+    box-shadow var(--transition-speed);
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--spotify-green);
+  box-shadow: 0 0 0 2px rgba(29, 185, 84, 0.5);
+}
+
+/* --- Primary Button (Common .btn and .social-btn styles) --- */
+.btn,
+.social-btn {
+  transition: background-color var(--transition-speed),
+    transform var(--transition-speed), border-color var(--transition-speed),
+    opacity var(--transition-speed);
+  cursor: pointer;
+  font-weight: 700;
+  border-radius: 50px;
+  color: var(--text-white);
+  font-size: 16px;
+  text-align: center;
+}
+
+.btn {
+  width: 100%;
+  padding: 15px;
+  background: var(--spotify-green);
+  border: none;
+  margin-bottom: 28px;
+  letter-spacing: 0.5px;
+  animation: slideIn 0.5s ease-out 0.2s backwards;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.btn:hover {
+  background: #1ed760;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(29, 185, 84, 0.4);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+/* --- Divider --- */
+.divider {
+  display: flex;
+  align-items: center;
+  color: var(--text-grey);
+  font-size: 14px;
+  margin-bottom: 28px;
+  opacity: 0.7;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--divider-color);
+  margin: 0 15px;
+}
+
+/* --- Social Buttons (IMPROVED ALIGNMENT) --- */
+.social-btn {
+  width: 100%;
+  padding: 14px;
+  background: transparent;
+  border: 1px solid var(--border-grey);
+  margin-bottom: 16px;
+
+  /* Use CSS Grid for alignment */
+  display: grid;
+  grid-template-columns: 40px 1fr 40px;
+  align-items: center;
+}
+
+.social-btn > * {
+  grid-column: 2;
+  text-align: center;
+}
+
+.social-btn img,
+.social-btn i {
+  grid-column: 1;
+  justify-self: center;
+}
+
+.social-btn:hover {
+  border-color: var(--text-white);
+  background: rgba(255, 255, 255, 0.05);
+  transform: scale(1.01);
+}
+
+.social-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+.social-btn .apple-icon {
+  width: 20px;
+  filter: brightness(0) invert(1);
+}
+
+.social-btn i {
+  font-size: 22px;
+}
+
+/* --- Footer --- */
+.footer {
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-grey);
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--divider-color);
+}
+
+.footer a {
+  color: var(--text-white);
+  font-weight: 700;
+  text-decoration: none;
+  transition: color var(--transition-speed);
+}
+
+.footer a:hover {
+  color: var(--spotify-green);
+  text-decoration: underline;
+}

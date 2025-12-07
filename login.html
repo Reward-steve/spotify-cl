@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Spotify — Log in CLONE</title>
+
+    <link
+      rel="icon"
+      href="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="style/login.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="logo">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg"
+          alt="Spotify logo"
+        />
+      </div>
+
+      <h1>Welcome back</h1>
+
+      <form onsubmit="return false;">
+        <label for="user">Email or username</label>
+        <input id="user" type="text" placeholder="Email or username" required />
+
+        <button class="btn">Continue</button>
+
+        <div class="divider">or</div>
+
+        <button class="social-btn">
+          <i class="ri-phone-fill"></i>
+          Continue with phone number
+        </button>
+
+        <button class="social-btn">
+          <img
+            src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"
+            alt="Google logo"
+          />
+          Continue with Google
+        </button>
+
+        <button class="social-btn">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Facebook_icon.svg"
+            alt="Facebook logo"
+          />
+          Continue with Facebook
+        </button>
+
+        <button class="social-btn">
+          <img
+            class="apple-icon"
+            src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"
+            alt="Apple logo"
+          />
+          Continue with Apple
+        </button>
+
+        <p class="footer">
+          Don't have an account? <a href="index.html">Sign up</a>
+        </p>
+      </form>
+    </div>
+  </body>
+</html>

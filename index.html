@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Spotify — Sign up CLONE</title>
+    <meta
+      name="description"
+      content="Beginner-friendly replica of Spotify sign up page using only HTML & CSS."
+    />
+    <link
+      rel="icon"
+      href="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="style/signup.css" />
+  </head>
+  <body>
+    <main class="card" role="main">
+      <div class="logo" aria-hidden="true">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg"
+          alt="Spotify logo"
+        />
+      </div>
+
+      <h1>Sign up to start listening</h1>
+
+      <form aria-label="Sign up form" onsubmit="return false;">
+        <div>
+          <label for="email">Email address</label>
+          <input
+            id="email"
+            type="email"
+            placeholder="name@domain.com"
+            required
+          />
+        </div>
+
+        <a
+          class="hint-link"
+          href="#"
+          onclick="document.getElementById('email').type='tel';document.getElementById('email').placeholder='Phone number';return false;"
+        >
+          Use phone number instead
+        </a>
+
+        <div>
+          <button class="btn" type="submit">Next</button>
+        </div>
+
+        <div class="divider">or</div>
+
+        <div class="socials">
+          <button
+            class="social-btn"
+            type="button"
+            aria-label="Sign up with Google"
+          >
+            <img
+              src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"
+              alt="Google logo"
+            />
+            Continue with Google
+          </button>
+
+          <button
+            class="social-btn"
+            type="button"
+            aria-label="Sign up with Apple"
+          >
+            <img
+              class="apple-icon"
+              src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"
+              alt="Apple logo"
+            />
+            Continue with Apple
+          </button>
+        </div>
+
+        <p class="footer">
+          Already have an account?
+          <a href="login.html">Log in</a>
+        </p>
+      </form>
+    </main>
+  </body>
+</html>

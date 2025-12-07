@@ -1,0 +1,6 @@
+/* Login Specific */
+
+/* Specific rule to make the Google logo round (2nd social button after divider) */
+.social-btn:nth-child(2) img {
+  border-radius: 50%;
+}

@@ -1,0 +1,32 @@
+/* Sign Up Specific */
+
+/* Adds the necessary container for social buttons */
+.socials {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Unique element: Use Phone/Email hint link */
+.hint-link {
+  display: block;
+  margin-top: -10px;
+  margin-bottom: 25px;
+  font-size: 14px;
+  color: var(--spotify-green);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition-speed);
+}
+
+.hint-link:hover {
+  color: #1ed760;
+  text-decoration: underline;
+}
+
+/* If you need different spacing for the logo: */
+/*
+.logo {
+  margin-bottom: 28px;
+}
+*/
